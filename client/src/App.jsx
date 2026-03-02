@@ -4,7 +4,7 @@ import ConnectionForm from './components/ConnectionForm';
 import ConnectionCard from './components/ConnectionCard';
 import { Search, Plus, Folder, ChevronLeft, ChevronRight } from 'lucide-react';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+const API_BASE_URL = import.meta.env.VITE_API_URL || (import.meta.env.PROD ? '' : 'http://localhost:5000');
 
 function App() {
     const [connections, setConnections] = useState([]);
